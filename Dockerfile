@@ -1,4 +1,4 @@
-FROM python:3.16.0a1-alpine
+FROM python:3.16.0a2-alpine
 ADD requirements.txt /tmp/requirements.txt
 RUN pip install -r /tmp/requirements.txt
 RUN mkdir -p /etc/scrapyd/ &&\
